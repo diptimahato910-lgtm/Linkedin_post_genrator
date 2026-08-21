@@ -137,3 +137,9 @@ Building on the tutorial, I extended and customized the project by:
 - 🎨 Improved the overall user experience and interface
 
 This project was created as a learning and portfolio project, with additional features and customizations implemented beyond the original tutorial.
+
+APPLICATION:
+<img width="1748" height="803" alt="image" src="https://github.com/user-attachments/assets/cb758ff5-e10c-4b87-8954-3ac336badbd5" />
+<img width="1687" height="809" alt="image" src="https://github.com/user-attachments/assets/b0f3c807-84cb-43c1-87c4-771e972a774b" />
+
+
